@@ -1,0 +1,11 @@
+{
+  "package_id": "com.yoshikouki.g2playground",
+  "edition": "202603",
+  "name": "g2-playground",
+  "version": "0.1.0",
+  "min_app_version": "0.1.0",
+  "tagline": "SDK exploration playground for Even G2",
+  "description": "A playground for exploring Even Hub SDK features on Even G2 smart glasses",
+  "author": "yoshikouki",
+  "entrypoint": "index.html"
+}
